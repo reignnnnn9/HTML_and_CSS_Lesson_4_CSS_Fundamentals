@@ -1,0 +1,49 @@
+* {
+    box-sizing: border-box;
+}
+
+* {
+    border: 2px solid black;
+}
+
+body {
+    background-color: teal;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    line-height: 1.6em;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: purple;
+    font-size: 2px;
+    margin: 1px;
+    padding: 2px;
+}
+
+h2 {
+    color: maroon;
+    font-size: 9px;
+    margin: 7px;
+    padding: 3;
+}
+
+p {
+  color: gold;
+  font-size: 1.6;
+  margin: 1;
+  padding: 1;  
+}
+
+.primary-color {
+    color: indigo;
+}
+
+.secondary-color {
+    color: limegreen;
+}
+
+.accent-color {
+    color: pink;
+}
+
